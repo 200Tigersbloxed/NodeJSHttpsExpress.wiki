@@ -1,4 +1,5 @@
 # How do I edit the Port?
+## As of v1.0.0
 Easy
 1) Edit the server.js file with whatever editor you use. (Preferred: Visual Studio Code)
 2) Change the port var to whatever port number you want. (Example: 80 for main HTTP connections)
