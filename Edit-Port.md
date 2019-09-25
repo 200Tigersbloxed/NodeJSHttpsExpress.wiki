@@ -1,11 +1,11 @@
 # How do I edit the Port?
 ## As of v1.0.2
 ### Editing HTTP Port
-1) Open Configuration.json
+1) Open config.json
 2) Find httpPORT
 3) Change the number to the port you want (80 is recommended for HTTP)
 ### Editing HTTPS Port
-1) Open Configuration.json
+1) Open config.json
 2) Find httpsPORT
 3) Change the number to the port you want (443 is recommended for HTTPS) 
 ## As of v1.0.0
